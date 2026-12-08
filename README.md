@@ -8,8 +8,7 @@
 </p><p align="center">
   <img src="https://img.shields.io/badge/BUILDING-REAL_PRODUCTS-343A40?style=for-the-badge" alt="Building real products"/>
   <img src="https://img.shields.io/badge/LEARNING-IN_PUBLIC-111827?style=for-the-badge" alt="Learning in public"/>
-  <img src="https://img.shields.io/badge/FOCUS-BACKEND_ENGINEERING-7138D8?style=for-the-badge" alt="Backend engineering"/>
-  <img src="https://img.shields.io/badge/EXPLORING-FULL_STACK-08783E?style=for-the-badge" alt="Full stack"/>
+  <img src="https://img.shields.io/badge/FOCUS-BACKEND_DEVELOPMENT-08783E?style=for-the-badge" alt="Backend development"/>
 </p>👨‍💻 About Me
 I'm a Computer Science and Engineering student at SRM Institute of Science and Technology, interested in software engineering, problem-solving and building technology that solves real-world problems.
 
@@ -17,7 +16,7 @@ I enjoy learning by building projects, experimenting with technologies and under
 - 🎓 Computer Science and Engineering student at SRM IST
 - 💻 Interested in software engineering and backend development
 - ☕ Working with Java, Spring Boot and C++
-- 🌐 Building full-stack web applications
+- 🌐 Building web applications with a focus on backend development
 - 🗄️ Exploring databases, REST APIs and system design
 - 🧠 Exploring Artificial Intelligence and Machine Learning
 - 🚀 Building projects for practical experience and professional growth
@@ -52,7 +51,7 @@ Tools, IoT & Development
   <img src="https://img.shields.io/badge/Arduino_IDE-00979D?style=flat-square&logo=arduino&logoColor=white" alt="Arduino IDE"/>
   <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square" alt="ESP32"/>
 </p>
-I enjoy working across the stack: from frontend interfaces and application logic to backend development, databases, analytics and hardware integrations.
+I focus on backend development, application logic, REST APIs and databases, while using frontend technologies to build practical applications.
 🚀 Products & Projects
 🏦 YC BANK — Banking Management System
 A banking application focused on digital banking operations and administrative management.
